@@ -1,0 +1,90 @@
+<svg width="900" height="580" viewBox="0 0 900 580" xmlns="http://www.w3.org/2000/svg" font-family="'Segoe UI', Arial, sans-serif">
+  <!-- Background -->
+  <rect width="900" height="580" fill="#0a0a0f" rx="16"/>
+
+  <!-- Title -->
+  <text x="450" y="44" text-anchor="middle" fill="#e8e8f0" font-size="22" font-weight="700" letter-spacing="-0.5">Mailora AI Agent — Architecture</text>
+
+  <!-- ── USER ── -->
+  <rect x="370" y="70" width="160" height="54" rx="12" fill="#1e1b3a" stroke="#7c6af7" stroke-width="1.5"/>
+  <text x="450" y="92" text-anchor="middle" fill="#7c6af7" font-size="11" font-weight="700" letter-spacing="1">USER</text>
+  <text x="450" y="110" text-anchor="middle" fill="#c8c4f0" font-size="13">Browser / App</text>
+
+  <!-- Arrow down -->
+  <line x1="450" y1="124" x2="450" y2="158" stroke="#4a4a60" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <polygon points="450,162 445,152 455,152" fill="#4a4a60"/>
+
+  <!-- ── FRONTEND ── -->
+  <rect x="310" y="162" width="280" height="64" rx="12" fill="#111118" stroke="#7c6af7" stroke-width="2"/>
+  <text x="450" y="184" text-anchor="middle" fill="#7c6af7" font-size="11" font-weight="700" letter-spacing="1">FRONTEND</text>
+  <text x="450" y="202" text-anchor="middle" fill="#e8e8f0" font-size="13" font-weight="600">Next.js 15 + TypeScript</text>
+  <text x="450" y="218" text-anchor="middle" fill="#6b6b80" font-size="11">Vercel  •  Chat UI  •  Draft Cards</text>
+
+  <!-- Arrow down -->
+  <line x1="450" y1="226" x2="450" y2="258" stroke="#4a4a60" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <polygon points="450,262 445,252 455,252" fill="#4a4a60"/>
+
+  <!-- ── BACKEND ── -->
+  <rect x="310" y="262" width="280" height="64" rx="12" fill="#111118" stroke="#4ef0c4" stroke-width="2"/>
+  <text x="450" y="284" text-anchor="middle" fill="#4ef0c4" font-size="11" font-weight="700" letter-spacing="1">BACKEND</text>
+  <text x="450" y="302" text-anchor="middle" fill="#e8e8f0" font-size="13" font-weight="600">FastAPI + Python</text>
+  <text x="450" y="318" text-anchor="middle" fill="#6b6b80" font-size="11">Render  •  REST API  •  OAuth2 PKCE</text>
+
+  <!-- Arrow right to Claude -->
+  <line x1="590" y1="294" x2="648" y2="294" stroke="#4a4a60" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <polygon points="652,294 642,289 642,299" fill="#4a4a60"/>
+
+  <!-- Arrow left to Google APIs -->
+  <line x1="310" y1="294" x2="252" y2="294" stroke="#4a4a60" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <polygon points="248,294 258,289 258,299" fill="#4a4a60"/>
+
+  <!-- Arrow down to Supabase -->
+  <line x1="450" y1="326" x2="450" y2="358" stroke="#4a4a60" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <polygon points="450,362 445,352 455,352" fill="#4a4a60"/>
+
+  <!-- ── CLAUDE AI ── -->
+  <rect x="652" y="248" width="210" height="92" rx="12" fill="#111118" stroke="#f0694e" stroke-width="2"/>
+  <text x="757" y="270" text-anchor="middle" fill="#f0694e" font-size="11" font-weight="700" letter-spacing="1">CLAUDE AI</text>
+  <text x="757" y="290" text-anchor="middle" fill="#e8e8f0" font-size="13" font-weight="600">Anthropic API</text>
+  <text x="757" y="308" text-anchor="middle" fill="#6b6b80" font-size="11">claude-sonnet-4</text>
+  <text x="757" y="326" text-anchor="middle" fill="#6b6b80" font-size="11">Tool Use  •  Intent Detection</text>
+
+  <!-- ── GOOGLE APIS ── -->
+  <rect x="38" y="248" width="210" height="92" rx="12" fill="#111118" stroke="#4ef0c4" stroke-width="2"/>
+  <text x="143" y="270" text-anchor="middle" fill="#4ef0c4" font-size="11" font-weight="700" letter-spacing="1">GOOGLE APIs</text>
+  <text x="143" y="292" text-anchor="middle" fill="#e8e8f0" font-size="13" font-weight="600">Gmail API</text>
+  <text x="143" y="310" text-anchor="middle" fill="#6b6b80" font-size="11">Send Emails</text>
+  <text x="143" y="328" text-anchor="middle" fill="#e8e8f0" font-size="13" font-weight="600">Calendar API</text>
+  <!-- <text x="143" y="346" text-anchor="middle" fill="#6b6b80" font-size="11">Schedule Meetings</text> -->
+
+  <!-- ── SUPABASE ── -->
+  <rect x="310" y="362" width="280" height="74" rx="12" fill="#111118" stroke="#3ecf8e" stroke-width="2"/>
+  <text x="450" y="384" text-anchor="middle" fill="#3ecf8e" font-size="11" font-weight="700" letter-spacing="1">SUPABASE</text>
+  <text x="450" y="404" text-anchor="middle" fill="#e8e8f0" font-size="13" font-weight="600">PostgreSQL Database</text>
+  <text x="450" y="422" text-anchor="middle" fill="#6b6b80" font-size="11">users  •  access_token  •  refresh_token  •  token_expiry</text>
+
+  <!-- ── LEGEND ── -->
+  <rect x="38" y="470" width="824" height="90" rx="12" fill="#111118" stroke="#2a2a35" stroke-width="1"/>
+  <text x="450" y="492" text-anchor="middle" fill="#6b6b80" font-size="11" font-weight="700" letter-spacing="1">FLOW</text>
+
+  <!-- Flow steps -->
+  <circle cx="80" cy="520" r="12" fill="#1e1b3a" stroke="#7c6af7" stroke-width="1.5"/>
+  <text x="80" y="524" text-anchor="middle" fill="#7c6af7" font-size="11" font-weight="700">1</text>
+  <text x="100" y="516" fill="#e8e8f0" font-size="11">User types request</text>
+  <text x="100" y="530" fill="#6b6b80" font-size="10">"Schedule meet with X at 3pm"</text>
+
+  <circle cx="260" cy="520" r="12" fill="#1e1b3a" stroke="#4ef0c4" stroke-width="1.5"/>
+  <text x="260" y="524" text-anchor="middle" fill="#4ef0c4" font-size="11" font-weight="700">2</text>
+  <text x="280" y="516" fill="#e8e8f0" font-size="11">Claude detects intent</text>
+  <text x="280" y="530" fill="#6b6b80" font-size="10">Calls schedule_meet tool</text>
+
+  <circle cx="460" cy="520" r="12" fill="#1e1b3a" stroke="#f0694e" stroke-width="1.5"/>
+  <text x="460" y="524" text-anchor="middle" fill="#f0694e" font-size="11" font-weight="700">3</text>
+  <text x="480" y="516" fill="#e8e8f0" font-size="11">Draft card shown</text>
+  <text x="480" y="530" fill="#6b6b80" font-size="10">User reviews and confirms</text>
+
+  <circle cx="650" cy="520" r="12" fill="#1e1b3a" stroke="#3ecf8e" stroke-width="1.5"/>
+  <text x="650" y="524" text-anchor="middle" fill="#3ecf8e" font-size="11" font-weight="700">4</text>
+  <text x="670" y="516" fill="#e8e8f0" font-size="11">Action executed</text>
+  <text x="670" y="530" fill="#6b6b80" font-size="10">Meet link returned ✅</text>
+</svg>
