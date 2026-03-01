@@ -4,8 +4,8 @@
 
 **An AI-powered productivity assistant that sends emails and schedules Google Meet meetings using natural language.**
 
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-Vercel-black?style=for-the-badge&logo=vercel)](https://ai-assistant-frontend.vercel.app)
-[![Backend](https://img.shields.io/badge/Backend-Render-46E3B7?style=for-the-badge&logo=render)](https://ai-assistant-backend-2wvu.onrender.com)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Vercel-black?style=for-the-badge&logo=vercel)](https://ai-assistant-frontend-ochre.vercel.app/)
+[![Backend](https://img.shields.io/badge/Backend-Render-46E3B7?style=for-the-badge&logo=render)](https://ai-assistant-backend-2wvu.onrender.com/)
 [![Made with Claude](https://img.shields.io/badge/AI-Claude%20Sonnet-orange?style=for-the-badge)](https://anthropic.com)
 
 ![Architecture](./architecture.svg)
@@ -163,8 +163,8 @@ NEXT_PUBLIC_BACKEND_URL=   # https://your-backend.onrender.com
 
 | Service | URL |
 |---------|-----|
-| 🌐 Frontend | [ai-assistant-frontend.vercel.app](https://ai-assistant-frontend.vercel.app) |
-| ⚙️ Backend | [ai-assistant-backend-2wvu.onrender.com](https://ai-assistant-backend-2wvu.onrender.com) |
+| 🌐 Frontend | [ai-assistant-frontend.vercel.app](https://ai-assistant-frontend-ochre.vercel.app/) |
+| ⚙️ Backend | [ai-assistant-backend-2wvu.onrender.com](https://ai-assistant-backend-2wvu.onrender.com/) |
 | 🗄️ Database | Supabase (PostgreSQL) |
 
 ---
